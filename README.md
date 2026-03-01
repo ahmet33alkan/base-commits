@@ -293,3 +293,8 @@
 - Exploring Base ecosystem: DeFi, NFTs, and onchain apps.
 - Building and deploying contracts to contribute to Base community.
 
+## Day 60 - Base Builder Notes
+- Learning Solidity and smart contract development on Base network.
+- Exploring Base ecosystem: DeFi, NFTs, and onchain apps.
+- Building and deploying contracts to contribute to Base community.
+
